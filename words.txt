@@ -1,0 +1,15 @@
+casa
+perro
+gato
+árbol
+cielo
+mar
+montaña
+libro
+computadora
+sol
+luna
+perro
+libro
+avion
+comoda
